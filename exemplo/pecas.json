@@ -1,0 +1,12 @@
+{
+  "pecas": [
+    {"id": "astrolabio", "titulo": "Astrolábio de latão", "periodo": "século XVI", "lugar": "Lisboa", "material": "latão", "temas": ["navegação", "astronomia", "comércio"], "ano": 1540},
+    {"id": "carta-seda", "titulo": "Carta náutica de seda", "periodo": "século XVI", "lugar": "Lisboa", "material": "seda", "temas": ["navegação", "comércio", "cartografia"], "ano": 1580},
+    {"id": "tabuleta", "titulo": "Tabuleta de argila das estrelas", "periodo": "1800 a.C.", "lugar": "Babilônia", "material": "argila", "temas": ["astronomia", "comércio", "escrita"], "ano": -1800},
+    {"id": "telescopio", "titulo": "Telescópio de latão", "periodo": "século XVIII", "lugar": "Londres", "material": "latão", "temas": ["astronomia", "navegação"], "ano": 1760},
+    {"id": "estandarte", "titulo": "Estandarte de festival de seda", "periodo": "século XVII", "lugar": "Quioto", "material": "seda", "temas": ["ritual", "comércio", "têxtil"], "ano": 1650},
+    {"id": "calendario", "titulo": "Disco-calendário de pedra", "periodo": "século XV", "lugar": "Tenochtitlan", "material": "pedra", "temas": ["astronomia", "ritual"], "ano": 1450},
+    {"id": "mascara", "titulo": "Máscara de dança de madeira", "periodo": "século XIX", "lugar": "Benin", "material": "madeira", "temas": ["ritual", "música"], "ano": 1850},
+    {"id": "mo", "titulo": "Mó de granito", "periodo": "século XX", "lugar": "Ilhas Faroé", "material": "granito", "temas": ["moagem"], "ano": 1920}
+  ]
+}
